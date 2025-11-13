@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Python venv (used earlier for PDF extraction)
+.venv/
+
+# Maven / Java
+target/
+core/target/
+replica/target/
+*.log
+
+# Build/Wrapper (not present but safe to ignore if added later)
+mvnw
+mvnw.cmd
+.mvn/
+
+# Env/config
+.env
+
+

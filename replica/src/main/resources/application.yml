@@ -1,0 +1,24 @@
+server:
+  # Replica runs on 8082 by default; run multiple instances on different ports to scale reads
+  port: 8082
+spring:
+  main:
+    banner-mode: "off"
+core:
+  # Base URL for the Core service that provides snapshot and SSE stream
+  base-url: "http://localhost:8081"
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+

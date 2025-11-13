@@ -1,0 +1,21 @@
+server:
+  # Core runs on 8081; replicas default to 8082
+  port: 8081
+spring:
+  main:
+    banner-mode: "off"
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+
