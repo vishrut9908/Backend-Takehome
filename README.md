@@ -1,6 +1,5 @@
 # Backend Take‑Home — Distributed State Replication (Sports Scores, SSE)
 
-### tl;dr
 - **Core** owns and updates in‑memory sports game state and **streams changes via SSE**.
 - **Replicas** bootstrap via **snapshot**, subscribe to the **SSE stream**, keep their own in‑memory copy, and **serve read‑only APIs**. Any number of replicas can run independently behind an LB.
 
